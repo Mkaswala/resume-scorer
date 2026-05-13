@@ -34,7 +34,7 @@ export default function UpgradeModal({ onClose }: UpgradeModalProps) {
             <Star className="w-8 h-8 text-accent fill-current" />
           </motion.div>
           
-          <h2 className="text-3xl font-display font-black text-foreground mb-3 tracking-tight">Upgrade to ResumeAI Pro</h2>
+          <h2 className="text-3xl font-display font-black text-foreground mb-3 tracking-tight">Upgrade to OptiScan AI Pro</h2>
           <p className="text-muted/80 mb-10 leading-relaxed text-lg font-medium">Join 10,000+ professionals using AI to optimize their career paths and land interviews faster.</p>
 
           <div className="space-y-5 mb-12">

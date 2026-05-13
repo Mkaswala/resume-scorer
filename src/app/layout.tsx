@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ResumeAI — AI Resume Scorer",
+  title: "OptiScan AI — AI Resume Scorer",
   description: "Get your resume scored by AI in 30 seconds. ATS analysis, keyword gaps, and rewritten bullets.",
 };
 

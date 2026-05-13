@@ -14,11 +14,11 @@ const Navbar = () => {
     >
       <div className="max-w-6xl mx-auto flex items-center justify-between px-8 py-4 glass rounded-[24px] shadow-2xl shadow-black/5 pointer-events-auto ring-1 ring-border-strong bg-white/80 backdrop-blur-xl">
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="w-10 h-10 bg-accent rounded-xl flex items-center justify-center shadow-lg shadow-accent/20 group-hover:rotate-6 transition-all duration-300">
-            <Zap className="w-5 h-5 text-white fill-current" />
+          <div className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-500 group-hover:scale-110 overflow-hidden">
+            <img src="/logo.png" alt="OptiScan AI Logo" className="w-full h-full object-cover" />
           </div>
           <span className="text-2xl font-display font-black tracking-tight text-foreground">
-            ResumeAI
+            OptiScan <span className="text-accent">AI</span>
           </span>
         </Link>
 

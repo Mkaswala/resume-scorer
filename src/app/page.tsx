@@ -262,10 +262,10 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-4 gap-16 text-left mb-24">
           <div className="col-span-2">
             <div className="flex items-center gap-3 mb-8">
-              <div className="w-10 h-10 bg-accent rounded-xl flex items-center justify-center shadow-lg shadow-accent/10">
-                <Zap className="w-5 h-5 text-white" />
+              <div className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-500 overflow-hidden">
+                <img src="/logo.png" alt="OptiScan AI Logo" className="w-full h-full object-cover" />
               </div>
-              <span className="text-2xl font-display font-black tracking-tight text-foreground">ResumeAI</span>
+              <span className="text-2xl font-display font-black tracking-tight text-foreground">OptiScan AI</span>
             </div>
             <p className="text-muted/40 text-[16px] font-medium leading-relaxed max-sm">
               The only AI resume analyzer you'll ever need. Built by career experts, powered by state-of-the-art LLMs.
@@ -290,7 +290,7 @@ export default function Home() {
         </div>
         <div className="max-w-6xl mx-auto px-6 pt-16 border-t border-border flex flex-col md:flex-row justify-between items-center gap-8">
           <p className="text-muted/40 text-[14px] font-bold tracking-tight">
-            © 2025 ResumeAI · Designed for Professionals.
+            © 2025 OptiScan AI · Designed for Professionals.
           </p>
           <div className="flex gap-10 text-muted/40 font-bold text-[14px]">
             <span className="hover:text-foreground cursor-pointer transition-colors">Twitter</span>
